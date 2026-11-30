@@ -32,10 +32,10 @@
 - Fidelity: section positions match ConsultPro within a few px at 1440 and 390 (eyebrow 1000, statement 1047, avatars 1300).
 - Phone-vs-desktop motion (`parity.mjs`, 15 routes × 3 browsers): 199 checks SAME, 0 different. Hero zoom and word reveal, section reveals (same trigger line, same timings), counters, carousel (entrance, 5 s autoplay, pause off screen, 8 blur layers), accordion + photo crossfade, 30 fps asterisk, Call/Book dock, real touch flings down and back.
 - Fixed while checking: (1) Chrome (desktop and Android) skipped the first-screen animation on roughly 1 fresh load in 3 (the class landed, nothing moved; Safari never did). `site.js` now confirms an entrance really started (`getAnimations`) and replays it if not: 0 skipped in 30 fresh loads each in real Chrome desktop, Chrome Android profile and WebKit iPhone. Same self-check on reveals, carousel entrance and counters. (2) The `js` flag is now set in the page head, so on a slow phone connection nothing shows and then hides while the script loads. (3) With no script at all, the first screen is simply shown. (4) Accordion rows now rise in like the other cards (their reveal was being overridden). (5) Buttons, card arrows and links give press feedback on touch, matching desktop hover.
-- Real-phone check by Bobby: pending.
+- Real-phone check by Bobby: done 2026-11-30 on the live test link ("Looks right").
 
 ## Open (needs Active Air / Bobby) — see `site/gaps.txt`
 - **License:** none found in the CT eLicense lookup for Andrew DeJesus or Active Air. The site makes no license claim. Biggest item.
 - Install price ranges, financing terms, service-call fee, hours, final town list, technician names, co-owner name (Karen DeJesus unconfirmed), Yelp rating, towns in reviews, online payment link (the Squarespace store goes away), booking tool with real open times, full-size job photos.
 - CT business record shows "Annual report past due" (due 2026-03-31) — worth telling the owner.
-- Real-phone check by Bobby still required. Not deployed.
+- Real-phone check by Bobby: done 2026-11-30. Only the noindex GitHub Pages test copy is live; activeairllc.com is untouched.
